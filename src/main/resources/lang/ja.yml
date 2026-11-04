@@ -1,5 +1,5 @@
 prefix: "&#7EF29A&lScheduler &8• &7"
-usage: "{prefix}&#4AA3FF&l使用方法 &8• &#E6E6E6/deltascheduler <reload|time>"
+usage: "{prefix}&#4AA3FF&l使用方法 &8• &#E6E6E6/alexscheduler <reload|time>"
 no-permission: "{prefix}&#FF4C4C&lエラー &8• &#E6E6E6このコマンドを使用する権限がありません。"
 reload-success: "{prefix}&#4CFF7A&l成功 &8• &#E6E6E6リロードに成功しました。"
 reload-failed: "{prefix}&#FF4C4C&lエラー &8• &#E6E6E6リロードに失敗しました。詳細はコンソールを確認してください。"

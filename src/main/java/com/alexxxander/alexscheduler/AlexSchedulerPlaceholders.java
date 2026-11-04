@@ -1,19 +1,19 @@
-package com.alexanderp.deltascheduler;
+package com.alexxxander.alexscheduler;
 
 import java.util.Locale;
 import me.clip.placeholderapi.expansion.PlaceholderExpansion;
 import org.bukkit.entity.Player;
 
-public final class DeltaSchedulerPlaceholders extends PlaceholderExpansion {
-    private final DeltaSchedulerPlugin plugin;
+public final class AlexSchedulerPlaceholders extends PlaceholderExpansion {
+    private final AlexSchedulerPlugin plugin;
 
-    public DeltaSchedulerPlaceholders(DeltaSchedulerPlugin plugin) {
+    public AlexSchedulerPlaceholders(AlexSchedulerPlugin plugin) {
         this.plugin = plugin;
     }
 
     @Override
     public String getIdentifier() {
-        return "deltascheduler";
+        return "alexscheduler";
     }
 
     @Override

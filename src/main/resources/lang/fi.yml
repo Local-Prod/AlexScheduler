@@ -1,5 +1,5 @@
 prefix: "&#7EF29A&lScheduler &8• &7"
-usage: "{prefix}&#4AA3FF&lKäyttö &8• &#E6E6E6/deltascheduler <reload|time>"
+usage: "{prefix}&#4AA3FF&lKäyttö &8• &#E6E6E6/alexscheduler <reload|time>"
 no-permission: "{prefix}&#FF4C4C&lVirhe &8• &#E6E6E6Sinulla ei ole oikeutta käyttää tätä komentoa."
 reload-success: "{prefix}&#4CFF7A&lValmis &8• &#E6E6E6Ladattu uudelleen onnistuneesti."
 reload-failed: "{prefix}&#FF4C4C&lVirhe &8• &#E6E6E6Uudelleenlataus epäonnistui. Katso lisätietoja konsolista."

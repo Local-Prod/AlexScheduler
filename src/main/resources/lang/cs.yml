@@ -1,5 +1,5 @@
 prefix: "&#7EF29A&lScheduler &8• &7"
-usage: "{prefix}&#4AA3FF&lPoužití &8• &#E6E6E6/deltascheduler <reload|time>"
+usage: "{prefix}&#4AA3FF&lPoužití &8• &#E6E6E6/alexscheduler <reload|time>"
 no-permission: "{prefix}&#FF4C4C&lChyba &8• &#E6E6E6Nemáte oprávnění k použití tohoto příkazu."
 reload-success: "{prefix}&#4CFF7A&lÚspěch &8• &#E6E6E6Úspěšně znovu načteno."
 reload-failed: "{prefix}&#FF4C4C&lChyba &8• &#E6E6E6Znovunačtení selhalo. Podrobnosti naleznete v konzoli."

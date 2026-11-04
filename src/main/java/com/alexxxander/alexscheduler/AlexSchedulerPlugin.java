@@ -1,4 +1,4 @@
-package com.alexanderp.deltascheduler;
+package com.alexxxander.alexscheduler;
 
 import java.io.File;
 import java.time.Instant;
@@ -25,9 +25,8 @@ import org.bukkit.configuration.file.YamlConfiguration;
 import org.bukkit.plugin.Plugin;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.scheduler.BukkitTask;
-import org.bstats.bukkit.Metrics;
 
-public final class DeltaSchedulerPlugin extends JavaPlugin {
+public final class AlexSchedulerPlugin extends JavaPlugin {
     private static final String PLACEHOLDER_TIME_LEFT = "time_left";
     private static final String PLACEHOLDER_TIME_DAYS = "time_days";
     private static final String PLACEHOLDER_TIME_HOURS = "time_hours";
@@ -46,35 +45,28 @@ public final class DeltaSchedulerPlugin extends JavaPlugin {
     private final Map<String, Long> placeholderIntervalMs = new ConcurrentHashMap<>();
     private final Map<String, CachedPlaceholderValue> placeholderCache = new ConcurrentHashMap<>();
     private final ZoneId schedulerZone = ZoneId.systemDefault();
-    private DeltaSchedulerPlaceholders placeholders;
+    private AlexSchedulerPlaceholders placeholders;
 
     @Override
     public void onEnable() {
         saveDefaultConfig();
         loadLang();
 
-        CommandExecutor command = new DeltaSchedulerCommand(this);
-        if (getCommand("deltascheduler") != null) {
-            getCommand("deltascheduler").setExecutor(command);
-            getCommand("deltascheduler").setTabCompleter((DeltaSchedulerCommand) command);
+        CommandExecutor command = new AlexSchedulerCommand(this);
+        if (getCommand("alexscheduler") != null) {
+            getCommand("alexscheduler").setExecutor(command);
+            getCommand("alexscheduler").setTabCompleter((AlexSchedulerCommand) command);
         }
 
         if (!reloadPlugin()) {
-            getLogger().severe("DeltaScheduler could not start. Disabling plugin.");
+            getLogger().severe("AlexScheduler could not start. Disabling plugin.");
             getServer().getPluginManager().disablePlugin(this);
             return;
         }
 
         registerPlaceholders();
 
-        try {
-            int pluginId = 32072;
-            new Metrics(this, pluginId);
-        } catch (Throwable t) {
-            getLogger().warning("Failed to initialize bStats metrics: " + t.getMessage());
-        }
-
-        getLogger().info("DeltaScheduler enabled.");
+        getLogger().info("AlexScheduler enabled.");
     }
 
     @Override
@@ -186,7 +178,7 @@ public final class DeltaSchedulerPlugin extends JavaPlugin {
             schedulerState = SchedulerState.DISABLED;
             cancelScheduledTask();
             clearPlaceholderCache();
-            getLogger().log(Level.SEVERE, "Could not reload DeltaScheduler.", exception);
+            getLogger().log(Level.SEVERE, "Could not reload AlexScheduler.", exception);
             return false;
         }
     }
@@ -343,15 +335,15 @@ public final class DeltaSchedulerPlugin extends JavaPlugin {
             return;
         }
 
-        DeltaSchedulerPlaceholders expansion = new DeltaSchedulerPlaceholders(this);
+        AlexSchedulerPlaceholders expansion = new AlexSchedulerPlaceholders(this);
         boolean registered = expansion.register();
         if (!registered) {
-            getLogger().warning("Failed to register PlaceholderAPI expansion 'deltascheduler'.");
+            getLogger().warning("Failed to register PlaceholderAPI expansion 'alexscheduler'.");
             return;
         }
 
         placeholders = expansion;
-        getLogger().info("Registered PlaceholderAPI expansion: deltascheduler");
+        getLogger().info("Registered PlaceholderAPI expansion: alexscheduler");
     }
 
     private synchronized void startScheduleMonitor() {
@@ -438,7 +430,7 @@ public final class DeltaSchedulerPlugin extends JavaPlugin {
     }
 
     private String toFullPlaceholder(String key) {
-        return "%deltascheduler_" + key + "%";
+        return "%alexscheduler_" + key + "%";
     }
 
     private CountdownData buildCountdownData(long remainingMs) {

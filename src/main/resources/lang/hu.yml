@@ -1,5 +1,5 @@
 prefix: "&#7EF29A&lScheduler &8• &7"
-usage: "{prefix}&#4AA3FF&lHasználat &8• &#E6E6E6/deltascheduler <reload|time>"
+usage: "{prefix}&#4AA3FF&lHasználat &8• &#E6E6E6/alexscheduler <reload|time>"
 no-permission: "{prefix}&#FF4C4C&lHiba &8• &#E6E6E6Nincs jogosultságod a parancs használatához."
 reload-success: "{prefix}&#4CFF7A&lSiker &8• &#E6E6E6Sikeresen újratöltve."
 reload-failed: "{prefix}&#FF4C4C&lHiba &8• &#E6E6E6Újratöltés sikertelen. Ellenőrizd a konzolt a részletekért."

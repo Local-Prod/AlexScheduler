@@ -1,5 +1,5 @@
 prefix: "&#7EF29A&lScheduler &8• &7"
-usage: "{prefix}&#4AA3FF&lВикористання &8• &#E6E6E6/deltascheduler <reload|time>"
+usage: "{prefix}&#4AA3FF&lВикористання &8• &#E6E6E6/alexscheduler <reload|time>"
 no-permission: "{prefix}&#FF4C4C&lПомилка &8• &#E6E6E6У вас немає дозволу на використання цієї команди."
 reload-success: "{prefix}&#4CFF7A&lУспішно &8• &#E6E6E6Успішно перезавантажено."
 reload-failed: "{prefix}&#FF4C4C&lПомилка &8• &#E6E6E6Не вдалося перезавантажити. Подробиці в консолі."

@@ -1,4 +1,4 @@
-package com.alexanderp.deltascheduler;
+package com.alexxxander.alexscheduler;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -9,10 +9,10 @@ import org.bukkit.command.CommandSender;
 import org.bukkit.command.TabCompleter;
 import org.bukkit.util.StringUtil;
 
-public final class DeltaSchedulerCommand implements CommandExecutor, TabCompleter {
-    private final DeltaSchedulerPlugin plugin;
+public final class AlexSchedulerCommand implements CommandExecutor, TabCompleter {
+    private final AlexSchedulerPlugin plugin;
 
-    public DeltaSchedulerCommand(DeltaSchedulerPlugin plugin) {
+    public AlexSchedulerCommand(AlexSchedulerPlugin plugin) {
         this.plugin = plugin;
     }
 
@@ -29,7 +29,7 @@ public final class DeltaSchedulerCommand implements CommandExecutor, TabComplete
             return true;
         }
 
-        if (!sender.hasPermission("deltascheduler.admin")) {
+        if (!sender.hasPermission("alexscheduler.admin")) {
             plugin.send(sender, "no-permission");
             return true;
         }
@@ -52,12 +52,12 @@ public final class DeltaSchedulerCommand implements CommandExecutor, TabComplete
         }
 
         plugin.send(sender, "reload-success");
-        DeltaSchedulerPlugin.SchedulerState state = plugin.getSchedulerState();
-        if (state == DeltaSchedulerPlugin.SchedulerState.RUNNING) {
+        AlexSchedulerPlugin.SchedulerState state = plugin.getSchedulerState();
+        if (state == AlexSchedulerPlugin.SchedulerState.RUNNING) {
             plugin.send(sender, "next-run", "{time}", plugin.getCountdownDisplay());
-        } else if (state == DeltaSchedulerPlugin.SchedulerState.NO_TIMES) {
+        } else if (state == AlexSchedulerPlugin.SchedulerState.NO_TIMES) {
             plugin.send(sender, "scheduler-no-times");
-        } else if (state == DeltaSchedulerPlugin.SchedulerState.NO_COMMANDS) {
+        } else if (state == AlexSchedulerPlugin.SchedulerState.NO_COMMANDS) {
             plugin.send(sender, "scheduler-no-commands");
         } else {
             plugin.send(sender, "reload-failed");

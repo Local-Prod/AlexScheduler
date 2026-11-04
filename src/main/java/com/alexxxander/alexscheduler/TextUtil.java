@@ -1,4 +1,4 @@
-package com.alexanderp.deltascheduler;
+package com.alexxxander.alexscheduler;
 
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;

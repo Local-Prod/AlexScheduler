@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/logo_transparent.png" alt="DeltaScheduler Logo" width="180" height="180" />
+  <img src="assets/logo_transparent.png" alt="AlexScheduler Logo" width="180" height="180" />
 </p>
 
-<h1 align="center">DeltaScheduler</h1>
+<h1 align="center">AlexScheduler</h1>
 
 <p align="center">
   <a href="https://papermc.io"><img src="https://img.shields.io/badge/Platform-Paper%20%2F%20Purpur%20%2F%20Spigot-green.svg" alt="Platform" /></a>
@@ -37,15 +37,15 @@ scheduler:
   times:
     hourly_announcement:
       - "00:00, 01:00, 02:00, 03:00, 04:00, 05:00, 06:00, 07:00, 08:00, 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00, 17:00, 18:00, 19:00, 20:00, 21:00, 22:00, 23:00"
-      - "[command] say This is a message from DeltaScheduler plugin, sent on every clock hour and you can edit it in config.yml"
+      - "[command] say This is a message from AlexScheduler plugin, sent on every clock hour and you can edit it in config.yml"
 
 placeholders:
   update-intervals:
-    "%deltascheduler_time_left%": 0
-    "%deltascheduler_time_days%": 1
-    "%deltascheduler_time_hours%": 1
-    "%deltascheduler_time_minutes%": 1
-    "%deltascheduler_time_seconds%": 1
+    "%alexscheduler_time_left%": 0
+    "%alexscheduler_time_days%": 1
+    "%alexscheduler_time_hours%": 1
+    "%alexscheduler_time_minutes%": 1
+    "%alexscheduler_time_seconds%": 1
 ```
 
 ---
@@ -54,8 +54,8 @@ placeholders:
 
 | Command | Permission | Description |
 | :--- | :--- | :--- |
-| `/deltascheduler reload` / `/ds reload` | `deltascheduler.admin` | Reloads configuration and language assets |
-| `/deltascheduler time` / `/ds time` | `deltascheduler.admin` | Displays current server time and timezone |
+| `/alexscheduler reload` / `/ds reload` | `alexscheduler.admin` | Reloads configuration and language assets |
+| `/alexscheduler time` / `/ds time` | `alexscheduler.admin` | Displays current server time and timezone |
 
 ---
 
@@ -63,11 +63,11 @@ placeholders:
 
 | Placeholder | Output Example | Description |
 | :--- | :--- | :--- |
-| `%deltascheduler_time_left%` | `1d 4h 32m 15s` | Complete countdown string |
-| `%deltascheduler_time_days%` | `1` | Days remaining |
-| `%deltascheduler_time_hours%` | `4` | Hours remaining |
-| `%deltascheduler_time_minutes%` | `32` | Minutes remaining |
-| `%deltascheduler_time_seconds%` | `15` | Seconds remaining |
+| `%alexscheduler_time_left%` | `1d 4h 32m 15s` | Complete countdown string |
+| `%alexscheduler_time_days%` | `1` | Days remaining |
+| `%alexscheduler_time_hours%` | `4` | Hours remaining |
+| `%alexscheduler_time_minutes%` | `32` | Minutes remaining |
+| `%alexscheduler_time_seconds%` | `15` | Seconds remaining |
 
 ---
 
@@ -86,4 +86,4 @@ Requires **Java 21+** and **Maven**:
 mvn clean package
 ```
 
-The compiled artifact will be placed in `target/DeltaScheduler-1.1.0.jar`.
+The compiled artifact will be placed in `target/AlexScheduler-1.1.0.jar`.

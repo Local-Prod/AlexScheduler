@@ -3,12 +3,12 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
-  <groupId>com.alexanderp</groupId>
-  <artifactId>DeltaScheduler</artifactId>
-  <version>1.1.0</version>
+  <groupId>com.alexxxander</groupId>
+  <artifactId>AlexScheduler</artifactId>
+  <version>1.2.0</version>
   <packaging>jar</packaging>
 
-  <name>DeltaScheduler</name>
+  <name>AlexScheduler</name>
   <description>Paper plugin for running console commands on a configurable schedule</description>
 
   <properties>
@@ -31,7 +31,7 @@
     <dependency>
       <groupId>io.papermc.paper</groupId>
       <artifactId>paper-api</artifactId>
-      <version>1.21.4-R0.1-SNAPSHOT</version>
+      <version>[26.2.build,)</version>
       <scope>provided</scope>
     </dependency>
     <dependency>
@@ -39,12 +39,6 @@
       <artifactId>placeholderapi</artifactId>
       <version>2.11.6</version>
       <scope>provided</scope>
-    </dependency>
-    <dependency>
-      <groupId>org.bstats</groupId>
-      <artifactId>bstats-bukkit</artifactId>
-      <version>3.2.1</version>
-      <scope>compile</scope>
     </dependency>
   </dependencies>
 
@@ -63,12 +57,6 @@
         <artifactId>maven-shade-plugin</artifactId>
         <version>3.5.0</version>
         <configuration>
-          <relocations>
-            <relocation>
-              <pattern>org.bstats</pattern>
-              <shadedPattern>com.alexanderp.deltascheduler.bstats</shadedPattern>
-            </relocation>
-          </relocations>
           <createDependencyReducedPom>false</createDependencyReducedPom>
         </configuration>
         <executions>
