@@ -54,8 +54,8 @@ placeholders:
 
 | Command | Permission | Description |
 | :--- | :--- | :--- |
-| `/alexscheduler reload` / `/ds reload` | `alexscheduler.admin` | Reloads configuration and language assets |
-| `/alexscheduler time` / `/ds time` | `alexscheduler.admin` | Displays current server time and timezone |
+| `/alexscheduler reload` / `/as reload` | `alexscheduler.admin` | Reloads configuration and language assets |
+| `/alexscheduler time` / `/as time` | `alexscheduler.admin` | Displays current server time and timezone |
 
 ---
 
@@ -86,4 +86,4 @@ Requires **Java 21+** and **Maven**:
 mvn clean package
 ```
 
-The compiled artifact will be placed in `target/AlexScheduler-1.1.0.jar`.
+The compiled artifact will be placed in `target/AlexScheduler-1.2.1.jar`.

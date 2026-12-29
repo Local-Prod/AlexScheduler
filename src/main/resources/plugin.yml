@@ -1,6 +1,6 @@
 name: AlexScheduler
 main: com.alexxxander.alexscheduler.AlexSchedulerPlugin
-version: 1.2.0
+version: 1.2.1
 api-version: "1.21"
 author: Alexxx_ander
 softdepend: [PlaceholderAPI]
