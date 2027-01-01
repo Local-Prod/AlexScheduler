@@ -27,6 +27,17 @@
 
 ---
 
+## 📸 Preview
+
+<p align="center">
+  <img src="assets/screenshots/time_and_broadcast.png" alt="Scheduler Time and Broadcast" width="580" />
+</p>
+<p align="center">
+  <img src="assets/screenshots/console_papi.png" alt="Startup and PlaceholderAPI Registration" width="760" />
+</p>
+
+---
+
 ## ⚙️ Configuration (`config.yml`)
 
 ```yaml
